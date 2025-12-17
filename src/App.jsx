@@ -1,5 +1,3 @@
-// import Counter from "./components/Counter";
-
 import Counter from "../components/Counter";
 
 function App() {
@@ -12,3 +10,6 @@ function App() {
 }
 
 export default App;
+
+
+

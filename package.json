@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "package.json",
+=======
+  "name": "my-first-react-component",
+>>>>>>> c8d4e834c81d2ee827b104650b49ba5d15b10d13
   "private": true,
   "version": "0.0.0",
   "type": "module",
